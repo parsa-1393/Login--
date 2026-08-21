@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* وسط افقی */
+  align-items: center; /* وسط عمودی */
+  background-image: url("lfndtoirttvx.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.user {
+  padding-bottom: 16px;
+}
+.box {
+  padding: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  border: rgba(255, 255, 255, 0.2);
+  border-radius: 10%;
+}
+.rem {
+  padding-top: 10%;
+  color: white;
+}
+.user input,
+.pass input {
+  width: 250px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.user input:focus,
+.pass input:focus {
+  outline: none;
+  border: 2px solid rgb(0, 0, 0);
+  box-shadow: 0 0 5px rgb(47, 49, 49);
+}
+
+.user input:hover,
+.pass input:hover {
+  transform: scale(1.02);
+}
+.user input,
+.pass input {
+  width: 250px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.8);
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.3s;
+}
+.user {
+  margin-bottom: 12px;
+}
+.login-btn {
+  width: 250px;
+  padding: 12px;
+  margin-top: 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: rgb(111, 0, 238);
+  color: black;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+.login-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px rgb(0, 0, 0);
+}
+.login-btn:focus {
+  outline: none;
+  box-shadow: 0 0 20px aqua;
+}
+.checkbox {
+  accent-color: aqua;
+  cursor: pointer;
+}
+
+.checkbox:hover {
+  border: black;
+}
+
+a {
+  color: white;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: rgb(106, 110, 110);
+  text-shadow: 0 0 5px rgb(97, 110, 110);
+}
+.rem2 {
+  padding-top: 10%;
+  color: white;
+}
+a:focus {
+  outline: none;
+  color: rgb(0, 0, 0);
+}
